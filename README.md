@@ -459,17 +459,6 @@ VoiceScore/
 
 ## 📖 Documentation
 
-### Complete Guides
-
-| Document | Purpose | When to Read |
-|----------|---------|--------------|
-| **[WORKFLOW_README.md](WORKFLOW_README.md)** | Complete workflow with examples | **Start here!** |
-| **[enhanced/README.md](enhanced/README.md)** | Enhanced pipeline quick start | Running enhanced version |
-| **[enhanced/TECHNICAL_WORKFLOW.md](enhanced/TECHNICAL_WORKFLOW.md)** | Deep technical breakdown (133k tokens) | Understanding internals |
-| **[PROJECT_STRUCTURE.md](PROJECT_STRUCTURE.md)** | Folder organization | Navigating codebase |
-| **[future_improvements.md](future_improvements.md)** | Optimization opportunities | Contributing/research |
-| **[D_DRIVE_MIGRATION.md](D_DRIVE_MIGRATION.md)** | Storage configuration details | Troubleshooting paths |
-
 ### Quick Links
 
 - **Installation:** See [Quick Start](#-quick-start)
@@ -769,18 +758,6 @@ with open("scraped_text.txt") as f:
     print(f"Text length: {len(text)} characters")
     print(f"Preview: {text[:500]}")
 ```
-
-### Getting Help
-
-1. **Check Documentation:** [WORKFLOW_README.md](WORKFLOW_README.md)
-2. **Review Logs:** Enable debug logging
-   ```python
-   import logging
-   logging.basicConfig(level=logging.DEBUG)
-   ```
-3. **GitHub Issues:** https://github.com/psankesh9/VoiceScore/issues
-4. **Email:** [Your contact email]
-
 ---
 
 ## 📊 Performance & Benchmarks
@@ -828,27 +805,3 @@ D:\VoiceScore\
 ```
 
 ---
-
-## 🗺️ Roadmap & Future Work
-
-### Near-Term (Next 3 Months)
-
-- [ ] **Web Interface** - Streamlit/Gradio UI for non-technical users
-- [ ] **More TTS Models** - ElevenLabs, Azure TTS, custom voices
-- [ ] **Voice Cloning** - Custom character voices from audio samples
-- [ ] **Emotion Detection** - TTS with emotional expression (angry, sad, happy)
-- [ ] **Multi-language Support** - Chinese, Japanese, Korean web novels
-- [ ] **Streaming Output** - Real-time audio generation without waiting for full chapter
-- [ ] **API Endpoint** - REST API for integration with other services
-
-### Medium-Term (6-12 Months)
-
-- [ ] **Fine-tuned Models** - Custom FastCoref trained on fiction data (85-92% accuracy)
-- [ ] **Character Voice Consistency** - Cross-chapter voice tracking
-- [ ] **Advanced Dialogue Attribution** - Better "who said what" detection
-- [ ] **Background Music & SFX** - Ambient audio for immersion
-- [ ] **Voice Customization UI** - Web interface for voice selection/adjustment
-- [ ] **Batch Novel Processing** - Full novel (100+ chapters) automation
-- [ ] **Mobile App** - iOS/Android app for on-the-go listening
-
-**Status:** ✅ Production Ready
