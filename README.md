@@ -6,13 +6,15 @@
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Status: Active Development](https://img.shields.io/badge/status-active-success.svg)]()
+[![Status: 2025 prototype](https://img.shields.io/badge/status-2025%20prototype-lightgrey.svg)]()
 
 [Quick Start](#-quick-start) • [Features](#-features) • [Documentation](#-documentation) • [Architecture](#-architecture) • [Examples](#-examples)
 
 </div>
 
 ---
+
+> **Note:** this repository is the 2025 prototype and is no longer updated. The current version is developed privately; see the [project page](https://psankesh9.github.io/projects/voicescore.html).
 
 ## 📌 Overview
 
